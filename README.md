@@ -37,6 +37,7 @@ I'm a tech enthusiast with a growing interest in networking, systems, and infras
 
 ### 🏅 Top Technologies
 <!-- Change this to worded list -->
+<!--
 [![Python Badge](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&labelColor=black&logo=python)](#) 
 [![R Badge](https://img.shields.io/badge/-R-2165B6?style=for-the-badge&labelColor=black&logo=r)](#)
 [![Pytorch Badge](https://img.shields.io/badge/-Pytorch-C13E24?style=for-the-badge&labelColor=black&logo=pytorch)](#) 
@@ -55,6 +56,7 @@ I'm a tech enthusiast with a growing interest in networking, systems, and infras
 [![Lambda Badge](https://img.shields.io/badge/-AWS_Lambda-FF9900?style=for-the-badge&labelColor=black&logo=awslambda)](#) 
 [![RDS Badge](https://img.shields.io/badge/-Amazon_RDS-527FFF?style=for-the-badge&labelColor=black&logo=amazonrds)](#) 
 [![Figma Badge](https://img.shields.io/badge/-Figma-F24E1E?style=for-the-badge&labelColor=black&logo=figma)](#) 
+-->
 
 ### 💼 Professional
 <!-- Make resume and portfolio -->
