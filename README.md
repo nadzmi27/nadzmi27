@@ -35,9 +35,9 @@ I'm a tech enthusiast with a growing interest in networking, systems, and infras
   </table>
 </div>
 
-### 🏅 Top Technologies
-<!-- Change this to worded list -->
 <!--
+### 🏅 Top Technologies
+
 [![Python Badge](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&labelColor=black&logo=python)](#) 
 [![R Badge](https://img.shields.io/badge/-R-2165B6?style=for-the-badge&labelColor=black&logo=r)](#)
 [![Pytorch Badge](https://img.shields.io/badge/-Pytorch-C13E24?style=for-the-badge&labelColor=black&logo=pytorch)](#) 
@@ -55,7 +55,8 @@ I'm a tech enthusiast with a growing interest in networking, systems, and infras
 [![Kafka Badge](https://img.shields.io/badge/-Apache_Kafka-231F20?style=for-the-badge&labelColor=black&logo=apachekafka)](#) 
 [![Lambda Badge](https://img.shields.io/badge/-AWS_Lambda-FF9900?style=for-the-badge&labelColor=black&logo=awslambda)](#) 
 [![RDS Badge](https://img.shields.io/badge/-Amazon_RDS-527FFF?style=for-the-badge&labelColor=black&logo=amazonrds)](#) 
-[![Figma Badge](https://img.shields.io/badge/-Figma-F24E1E?style=for-the-badge&labelColor=black&logo=figma)](#) 
+[![Figma Badge](https://img.shields.io/badge/-Figma-F24E1E?style=for-the-badge&labelColor=black&logo=figma)](#)
+
 -->
 
 ### 💼 Professional
@@ -63,6 +64,7 @@ I'm a tech enthusiast with a growing interest in networking, systems, and infras
 - 📃 [My Resume/CV](#)
 - ✨ [Portfolio](https://nadzmi.dev)
 
+<!--
 <br>
 <details>
 <summary>
@@ -73,3 +75,4 @@ I'm a tech enthusiast with a growing interest in networking, systems, and infras
 I love learning new things, therefore I have a wide range of hobbies. This includes playing guitar, skateboarding, rollerblading, ice-skating and more. I also love to stay active by doing callisthenics and running. Most importantly, I love to have fun >:)
 
 </details>
+-->
