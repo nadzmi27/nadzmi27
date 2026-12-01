@@ -1,6 +1,6 @@
 # Hi I'm Nadzmi <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="28px" height="28px" alt="hi">
 
-I'm studying **Bachelor of Computer Science (Specialising in Data Science)** and **Bachelor of Commerce (Specialising in Business Analytics)** at **Monash University Australia**. I enjoy playing chess and callisthenics. My interest lies mainly in **ML/AI**,**Data Science**, and recently I've been working on full-stack web development. Please also check my [Kaggle](https://www.kaggle.com/nadzmiagthomas) for some of the work I've published. 
+I'm a tech enthusiast with a growing interest in networking, systems, and infrastructure. I enjoy building things, connecting systems, and exploring how technology works behind the scenes. 
 
 📫 Reach out to me!
 
